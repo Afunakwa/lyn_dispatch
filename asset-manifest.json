@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/static/css/main.cebf776f.css",
+    "main.js": "/static/js/main.cc8d072d.js",
+    "static/js/453.63840e8f.chunk.js": "/static/js/453.63840e8f.chunk.js",
+    "static/media/img2.png": "/static/media/img2.9328f53ac45847a7d76c.png",
+    "static/media/img1.png": "/static/media/img1.d90120c89f175f7b6acb.png",
+    "static/media/img5.png": "/static/media/img5.330d9fcf2ac6f805ea01.png",
+    "static/media/img4.png": "/static/media/img4.7464f3067f5b32e20cfc.png",
+    "static/media/img3.png": "/static/media/img3.305baa41e0d2205d760f.png",
+    "static/media/truck.jpg": "/static/media/truck.db3a628eae9b34225782.jpg",
+    "static/media/RoquelynObisCV.pdf": "/static/media/RoquelynObisCV.b7e2be6db3f2849ef256.pdf",
+    "static/media/target.png": "/static/media/target.d38ac20f1fafc89c44c6.png",
+    "static/media/drivercomm.png": "/static/media/drivercomm.1117c10e47f9a4a041c9.png",
+    "static/media/broker.png": "/static/media/broker.803e80fef5dc8a759356.png",
+    "static/media/tracking.png": "/static/media/tracking.f8715316b2370e9ec271.png",
+    "static/media/support.png": "/static/media/support.2ea6d4d28ee3329b1ab9.png",
+    "static/media/chat.png": "/static/media/chat.bf01e6c049af567bebee.png",
+    "static/media/notepad.png": "/static/media/notepad.f19de50f2e63ec0d9553.png",
+    "static/media/light.png": "/static/media/light.c4d9fd35a4b87d042563.png",
+    "static/media/comments.svg": "/static/media/comments.4246e1b68ed905953b4ea32e188ba38a.svg",
+    "static/media/phone-call.svg": "/static/media/phone-call.cbfae9875cf57efacf334eba6eeb34cf.svg",
+    "index.html": "/index.html",
+    "static/media/user-time.svg": "/static/media/user-time.255b57e3170149f7359252476b03c320.svg",
+    "static/media/clipboard.svg": "/static/media/clipboard.a523a32c3fe437454fc27a87e79837c3.svg",
+    "static/media/search.svg": "/static/media/search.4d504e7a47c90976b6978e48f789f654.svg",
+    "static/media/headset.svg": "/static/media/headset.fab187abba6052939641ae23b0bff1b9.svg",
+    "main.cebf776f.css.map": "/static/css/main.cebf776f.css.map",
+    "main.cc8d072d.js.map": "/static/js/main.cc8d072d.js.map",
+    "453.63840e8f.chunk.js.map": "/static/js/453.63840e8f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cebf776f.css",
+    "static/js/main.cc8d072d.js"
+  ]
+}
